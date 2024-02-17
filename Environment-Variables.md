@@ -62,6 +62,25 @@ PLAYGROUND_AUTH_PACKAGES=playground-login-blade, playground-site-blade, playgrou
 |----------------------------|----------|----------------------------|
 | `PLAYGROUND_AUTH_REDIRECT` | `string` | `playground-auth.redirect` |
 
+Publish the configuration to disable redirects an authentication errors:
+
+```php
+/*
+|--------------------------------------------------------------------------
+| Redirects
+|--------------------------------------------------------------------------
+|
+| PLAYGROUND_AUTH_REDIRECT may be disabled to show an error page instead.
+*/
+
+/**
+ * @var ?string redirect   Specify for redirect()->guest($redirect)
+ */
+// 'redirect' => env('PLAYGROUND_AUTH_REDIRECT', 'login'),
+'redirect' => null,
+```
+- See the [playground-auth package configuration](/gammamatrix/playground-auth/blob/develop/config/playground-auth.php#L53) on the develop branch.
+
 ## Token
 
 | env()                              | type   | config()                           |
