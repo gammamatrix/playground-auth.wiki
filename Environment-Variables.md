@@ -19,7 +19,8 @@ Specify the packages that have abilities
 | `PLAYGROUND_AUTH_PACKAGES`                  | `string` | `playground-auth.packages`                |
 | `PLAYGROUND_AUTH_REQUIRE_PACKAGE_ABILITIES` | `bool` | `playground-auth.require.package_abilities` |
 
-`PLAYGROUND_AUTH_PACKAGES` is a CSV list of package slug configuration names, spaces are permitted. By default, `playground-auth` is included.
+- `PLAYGROUND_AUTH_PACKAGES` is a CSV list of package slug configuration names, spaces are permitted. 
+
 For example:
 ```env
 #
@@ -27,6 +28,7 @@ PLAYGROUND_PACKAGES=playground,playground-auth,playground-blade,playground-http,
 #
 PLAYGROUND_AUTH_PACKAGES=playground-login-blade, playground-site-blade, playground-matrix-resource
 ```
+- By default, `playground-auth` is included in PLAYGROUND_AUTH_PACKAGES, if omitted, when `PLAYGROUND_AUTH_REQUIRE_PACKAGE_ABILITIES === true`
 
 
 ## Loading
