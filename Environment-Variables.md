@@ -10,6 +10,25 @@
 | `PLAYGROUND_AUTH_USER_ROLE`       | `bool`   | `playground-auth.userRole`       |
 | `PLAYGROUND_AUTH_USER_ROLES`      | `bool`   | `playground-auth.userRoles`      |
 
+## Packages
+
+Specify the packages that have abilities
+
+| env()                                       | type     | config()                                  |
+|---------------------------------------------|----------|-------------------------------------------|
+| `PLAYGROUND_AUTH_PACKAGES`                  | `string` | `playground-auth.packages`                |
+| `PLAYGROUND_AUTH_REQUIRE_PACKAGE_ABILITIES` | `bool` | `playground-auth.require.package_abilities` |
+
+`PLAYGROUND_AUTH_PACKAGES` is a CSV list of package slug configuration names, spaces are permitted. By default, `playground-auth` is included.
+For example:
+```env
+#
+PLAYGROUND_PACKAGES=playground,playground-auth,playground-blade,playground-http,playground-login-blade,playground-site-blade,playground-matrix-resource,playground-test
+#
+PLAYGROUND_AUTH_PACKAGES=playground-login-blade, playground-site-blade, playground-matrix-resource
+```
+
+
 ## Loading
 
 | env()                               | type   | config()                            |
