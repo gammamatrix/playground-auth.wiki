@@ -2,12 +2,12 @@
 
 Verify
 
-| env()                               | type | config()                            |
-|-------------------------------------|-------------------------------------|
-| `PLAYGROUND_AUTH_VERIFY`     | string | `playground-auth.verify`     |
-| `PLAYGROUND_AUTH_REDIRECT`     | string | `playground-auth.verify`     |
-| `PLAYGROUND_AUTH_REDIRECT`     | string | `playground-auth.verify`     |
-| `PLAYGROUND_AUTH_REDIRECT`     | string | `playground-auth.verify`     |
+| env()                          | type     | config()                  |
+|--------------------------------|----------|---------------------------|
+| `PLAYGROUND_AUTH_VERIFY`       | `string` | `playground-auth.verify` |
+| `PLAYGROUND_AUTH_REDIRECT`     | `string` | `playground-auth.verify`     |
+| `PLAYGROUND_AUTH_REDIRECT`     | `string` | `playground-auth.verify`     |
+| `PLAYGROUND_AUTH_REDIRECT`     | `string` | `playground-auth.verify`     |
 
 ## Loading
 
@@ -18,6 +18,13 @@ Verify
 
 ## Redirects
 
-| env()                      | type   | config()                   |
-|----------------------------|--------|----------------------------|
-| `PLAYGROUND_AUTH_REDIRECT` | string | `playground-auth.redirect` |
+| env()                      | type     | config()                   |
+|----------------------------|----------|----------------------------|
+| `PLAYGROUND_AUTH_REDIRECT` | `string` | `playground-auth.redirect` |
+
+## Token
+
+| env()                             | type   | config()                            |
+|-----------------------------------|--------|-----------------------------|
+| `PLAYGROUND_AUTH_TOKEN_ABILITIES` | string | `playground-auth.token.abilities`     |
+| `PLAYGROUND_AUTH_REDIRECT`     | string | `playground-auth.verify`     |
