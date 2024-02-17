@@ -10,6 +10,24 @@
 | `PLAYGROUND_AUTH_USER_ROLE`       | `bool`   | `playground-auth.userRole`       |
 | `PLAYGROUND_AUTH_USER_ROLES`      | `bool`   | `playground-auth.userRoles`      |
 
+## Debugging
+
+To enable debugging troubleshooting messages while implementing token abilities, set both `app.debug` and `playground-auth.debug` to `TRUE`. 
+
+Also make sure: `LOG_LEVEL === DEBUG`. And check your stack. You can see what is set in `artisan about`
+
+These options may be set via the configuration files of the .env.
+
+| env()                   | type     | config()                |
+|-------------------------|----------|-------------------------|
+| `APP_DEBUG`             | `bool`   | `app.debug`             |
+| `LOG_LEVEL`             | `string` | `debug`                 |
+| `PLAYGROUND_AUTH_DEBUG` | `bool`   | `playground-auth.debug` |
+
+
+See the debugging messages using `Log::debug`
+
+
 ## Packages
 
 Specify the packages that have abilities:
