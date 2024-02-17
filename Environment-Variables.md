@@ -12,7 +12,7 @@
 
 ## Packages
 
-Specify the packages that have abilities
+Specify the packages that have abilities:
 
 | env()                                       | type     | config()                                  |
 |---------------------------------------------|----------|-------------------------------------------|
