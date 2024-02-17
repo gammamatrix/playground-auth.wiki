@@ -25,7 +25,12 @@
 
 ## Token
 
-| env()                             | type   | config()                            |
-|-----------------------------------|--------|-----------------------------|
-| `PLAYGROUND_AUTH_TOKEN_ABILITIES` | string | `playground-auth.token.abilities`     |
-| `PLAYGROUND_AUTH_REDIRECT`     | string | `playground-auth.verify`     |
+| env()                              | type   | config()                           |
+|------------------------------------|--------|------------------------------------|
+| `PLAYGROUND_AUTH_TOKEN_ABILITIES`  | string | `playground-auth.token.abilities`  |
+| `PLAYGROUND_AUTH_TOKEN_EXPIRES`    | string | `playground-auth.token.expires`    |
+| `PLAYGROUND_AUTH_TOKEN_NAME`       | string | `playground-auth.token.name`       |
+| `PLAYGROUND_AUTH_TOKEN_LISTED`     | string | `playground-auth.token.listed`     |
+| `PLAYGROUND_AUTH_TOKEN_ROLES`      | string | `playground-auth.token.roles`      |
+| `PLAYGROUND_AUTH_TOKEN_PRIVILEGES` | string | `playground-auth.token.privileges` |
+| `PLAYGROUND_AUTH_TOKEN_SANCTUM`    | string | `playground-auth.token.sanctum`    |
